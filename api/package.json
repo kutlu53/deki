@@ -9,6 +9,7 @@
   },
   "scripts": {
     "start": "node server.js",
+    "start:okul": "node --use-system-ca server.js",
     "dev": "node --watch server.js",
     "test": "node --test lib/*.test.js",
     "senaryo": "node ../tests/karsilastir.js"

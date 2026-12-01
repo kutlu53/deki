@@ -26,6 +26,8 @@ npm start                   # http://localhost:8787
 
 Sunucu hem `web/` dosyalarını hem `/api/*` uç noktalarını aynı adresten verir. Anahtar yokken arayüz açılır, kriz mesajı ve hak kartları çalışır, sohbet yedek mesaj döndürür.
 
+Okul/kurum ağında `self-signed certificate` ya da "sağlayıcıya ulaşılamadı" hatası çıkarsa ağ HTTPS trafiğini denetliyordur. `npm run start:okul` sunucuyu Windows sertifika deposuyla başlatır (Node 22.15+ gerekir). Render'da buna gerek yoktur.
+
 Geliştirme: `npm run dev` (dosya değişince yeniden başlar). Birim testleri: `npm test`.
 
 ## Mesaj akışı
