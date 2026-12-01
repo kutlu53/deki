@@ -1,0 +1,15 @@
+{
+  "name": "DeKi: Haklarımı Öğreniyorum",
+  "short_name": "DeKi",
+  "description": "Çocuklar için hak temelli sohbet arkadaşı. Hesap gerektirmez.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F2F8",
+  "theme_color": "#D6242A",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

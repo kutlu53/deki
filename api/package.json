@@ -1,0 +1,19 @@
+{
+  "name": "voki-api",
+  "version": "0.1.0",
+  "description": "DeKi aracı sunucu: API anahtarını gizler, güvenlik kontrollerini yapar, modeli çağırır.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test lib/*.test.js",
+    "senaryo": "node ../tests/karsilastir.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0"
+  }
+}

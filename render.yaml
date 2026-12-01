@@ -1,0 +1,22 @@
+# Render.com tek tıkla kurulum (Blueprint). Sunucu hem arayüzü hem /api/* uç noktalarını verir.
+# ANTHROPIC_API_KEY kurulum sırasında Render panelinden girilir; depoya asla yazılmaz.
+services:
+  - type: web
+    name: deki
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: cd api && npm ci --omit=dev
+    startCommand: node api/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: VOKI_MODEL
+        value: claude-haiku-5-5
+      - key: NODE_VERSION
+        value: "20"
+      - key: VOKI_DAILY_LIMIT
+        value: "60"
+      - key: CORS_ORIGIN
+        value: https://kutlu53.github.io

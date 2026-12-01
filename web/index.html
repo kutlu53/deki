@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DeKi</title>
+<meta name="description" content="DeKi: çocuklar için hak temelli sohbet arkadaşı. Hesap gerektirmez.">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1424" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DeKi">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<dialog id="onboard" class="onboard" aria-labelledby="ob-title">
+  <div class="puppet" id="ob-puppet" aria-hidden="true"></div>
+  <h1 id="ob-title">Merhaba, ben DeKi</h1>
+  <p>Bir bilgisayar programıyım, gerçek bir insan değilim. Sana haklarını anlatabilirim ve seni dinleyebilirim.</p>
+  <ul class="ob-list">
+    <li>Konuştuklarımız kaydedilmez.</li>
+    <li>Adını, okulunu, adresini yazmana gerek yok.</li>
+    <li>Zor bir konuda seni güvendiğin bir büyüğe yönlendiririm.</li>
+  </ul>
+  <label class="ob-check"><input type="checkbox" id="ob-adult"> Bir velim ya da öğretmenim DeKi'yi kullanmama izin verdi.</label>
+  <div class="ob-age" role="group" aria-label="Yaş grubu">
+    <span>Kaç yaşındasın?</span>
+    <button type="button" class="chip" data-age="9-12" aria-pressed="true">9–12</button>
+    <button type="button" class="chip" data-age="13-16" aria-pressed="false">13–16</button>
+  </div>
+  <button type="button" class="btn btn-primary" id="ob-start" disabled>Başlayalım</button>
+  <p class="ob-small muted">Veli ve öğretmenler için: DeKi hesap açmaz, veri toplamaz. Pilot sürümdür.</p>
+</dialog>
+
+<div class="phone">
+  <header class="bar">
+    <span class="wordmark">De<b>Ki</b></span>
+    <a class="back" href="yardim.html#ayarlar" aria-label="Ayarlar" title="Ayarlar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+    </a>
+  </header>
+
+  <main class="screen home">
+    <div class="hero">
+      <div class="speech" id="speech" aria-live="polite">Merhaba! Ben DeKi.</div>
+      <div class="puppet-big puppet" id="puppet" role="button" tabindex="0" aria-label="DeKi'ye dokun"></div>
+    </div>
+    <h1>Haklarını birlikte öğrenelim</h1>
+    <p class="lead">Merak ettiklerini sor, hak kartlarına bak, aklındakini anlat.</p>
+    <a class="btn btn-primary" href="sohbet.html">Sohbet et</a>
+    <div class="tiles">
+      <a class="tile rights" href="haklar.html">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span>
+        <strong>Haklarım</strong><span>4 hak grubu, kartlar ve sorular</span>
+      </a>
+      <a class="tile help" href="yardim.html">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg></span>
+        <strong>Yardım</strong><span>Destek hatları ve not alanı</span>
+      </a>
+    </div>
+  </main>
+
+  <nav class="tabbar" aria-label="Bölümler">
+    <a href="index.html" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Ana</span></a>
+    <a href="sohbet.html" data-tab="chat"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-4.6A8 8 0 1 1 21 12z"/></svg><span>Sohbet</span></a>
+    <a href="haklar.html" data-tab="rights"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Haklar</span></a>
+    <a href="yardim.html" data-tab="help"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg><span>Yardım</span></a>
+  </nav>
+</div>
+
+<script src="puppet.js"></script>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

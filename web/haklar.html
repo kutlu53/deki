@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Haklarım · DeKi</title>
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1424" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone">
+  <header class="bar">
+    <a class="back" id="back" href="haklar.html" aria-label="Geri" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </a>
+    <h1 id="title">Haklarım</h1>
+    <div class="av puppet" id="avatar" aria-hidden="true"></div>
+  </header>
+
+  <main class="screen" id="screen" aria-label="Hak kartları">
+    <p class="muted" id="lead">Her çocuğun dört ana hak grubu var. Birine dokun.</p>
+    <div id="body"></div>
+  </main>
+
+  <nav class="tabbar" aria-label="Bölümler">
+    <a href="index.html" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Ana</span></a>
+    <a href="sohbet.html" data-tab="chat"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-4.6A8 8 0 1 1 21 12z"/></svg><span>Sohbet</span></a>
+    <a href="haklar.html" data-tab="rights"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Haklar</span></a>
+    <a href="yardim.html" data-tab="help"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg><span>Yardım</span></a>
+  </nav>
+</div>
+
+<script src="puppet.js"></script>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="rights.js"></script>
+</body>
+</html>

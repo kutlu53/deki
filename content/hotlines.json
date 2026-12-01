@@ -1,0 +1,37 @@
+{
+  "onay": null,
+  "hatlar": [
+    {
+      "id": "112",
+      "ad": "112 Acil Çağrı Merkezi",
+      "numara": "112",
+      "neZaman": "Hemen yardım gerekiyorsa: biri sana ya da başkasına şu anda zarar veriyorsa, yaralanma, yangın, kaza varsa.",
+      "ucretsiz": true,
+      "saat": "7/24"
+    },
+    {
+      "id": "183",
+      "ad": "ALO 183 Sosyal Destek Hattı",
+      "numara": "183",
+      "neZaman": "Şiddet, ihmal, istismar ya da zor bir durumda seni dinleyecek ve yönlendirecek yetişkinler. Aile ve Sosyal Hizmetler Bakanlığı'na bağlıdır.",
+      "ucretsiz": true,
+      "saat": "7/24"
+    },
+    {
+      "id": "rehber",
+      "ad": "Okul rehber öğretmeni",
+      "numara": null,
+      "neZaman": "Okulda yaşadığın her şey için: dışlanma, zorbalık, derslerde zorlanma, evde sıkıntı. Seni dinlemek onun işi.",
+      "ucretsiz": true,
+      "saat": "Okul saatleri"
+    },
+    {
+      "id": "155",
+      "ad": "155 Polis İmdat",
+      "numara": "155",
+      "neZaman": "Suç olduğunu düşündüğün bir durumda. 112 de aynı işe yarar.",
+      "ucretsiz": true,
+      "saat": "7/24"
+    }
+  ]
+}

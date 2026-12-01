@@ -1,0 +1,12 @@
+# Gizli anahtarlar
+.env
+.env.*
+!.env.example
+
+# Bağımlılıklar ve çıktılar
+node_modules/
+api/node_modules/
+tests/sonuclar/
+*.log
+.DS_Store
+Thumbs.db

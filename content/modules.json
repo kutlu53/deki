@@ -1,0 +1,211 @@
+{
+  "surum": "0.1-taslak",
+  "uyari": "TASLAK. Hukuki içerik uzman onayından geçmeden yayına girmez.",
+  "moduller": [
+    {
+      "id": "yasama",
+      "ad": "Yaşama hakkı",
+      "renk": "red",
+      "ozet": "Sağlıklı, güvenli ve iyi bakılarak büyümek her çocuğun hakkı.",
+      "onay": null,
+      "kartlar": [
+        {
+          "id": "yasama-1",
+          "baslik": "Yaşama ve büyüme hakkın var",
+          "metin": "Her çocuğun yaşama, sağlıklı büyüme ve iyi bakılma hakkı vardır. Devletin ve yetişkinlerin görevi bunu sağlamaktır.",
+          "chds": [6],
+          "ornek": "Hasta olduğunda doktora gitmek, aşı olmak, yeterli yemek yemek bu hakkın parçasıdır."
+        },
+        {
+          "id": "yasama-2",
+          "baslik": "Sağlık hakkı",
+          "metin": "Hastalandığında tedavi olmak, temiz su ve yeterli yiyecek senin hakkın. Bunlar bir lütuf değil, hakkın.",
+          "chds": [24],
+          "ornek": "Dişin ağrıyorsa diş hekimine gitmek istemen normaldir, bunu ailene söyleyebilirsin."
+        },
+        {
+          "id": "yasama-3",
+          "baslik": "Güvenli bir ev ve yeterli yaşam",
+          "metin": "Barınma, giyim ve beslenme gibi temel ihtiyaçların karşılanması gerekir. Ailen zorlanıyorsa devletin destek vermesi gerekir.",
+          "chds": [27],
+          "ornek": "Kış günü soğukta kalmak, sık sık aç kalmak normal değildir. Bir öğretmene söylemek yardım bulmanı sağlayabilir."
+        }
+      ],
+      "quiz": [
+        {
+          "soru": "Hasta olan bir çocuğun doktora götürülmesi…",
+          "secenekler": ["Ailenin keyfine kalmıştır", "Çocuğun hakkıdır", "Sadece büyükler için geçerlidir"],
+          "dogru": 1,
+          "aciklama": "Sağlık hakkı her çocuk için geçerlidir."
+        }
+      ]
+    },
+    {
+      "id": "gelisme",
+      "ad": "Gelişme hakkı",
+      "renk": "yellow",
+      "ozet": "Okula gitmek, oynamak, dinlenmek ve öğrenmek senin hakkın.",
+      "onay": null,
+      "kartlar": [
+        {
+          "id": "gelisme-1",
+          "baslik": "Eğitim hakkı",
+          "metin": "Her çocuğun okula gitme ve öğrenme hakkı vardır. Kimse seni okuldan alıkoyamaz. Okulda disiplin de senin onurunu kırmadan uygulanmalıdır.",
+          "chds": [28, 29],
+          "ornek": "Çalışmak, ev işi ya da kardeşe bakmak yüzünden okula gidememek bir hak ihlali olabilir."
+        },
+        {
+          "id": "gelisme-2",
+          "baslik": "Oyun ve dinlenme hakkı",
+          "metin": "Oynamak, dinlenmek ve boş zaman geçirmek bir kayıp değil, hakkındır. Oyun, büyümenin parçasıdır.",
+          "chds": [31],
+          "ornek": "Sürekli ders, kurs ve işle dolu bir günde hiç oyun zamanı olmaması dinlenme hakkınla çelişir."
+        },
+        {
+          "id": "gelisme-3",
+          "baslik": "Bilgiye ulaşma hakkı",
+          "metin": "Yaşına uygun, doğru bilgiye ulaşma hakkın var. Kitaplar, internet ve haberler bunun araçları. Yetişkinler seni zararlı içerikten korumalı ama bilgiden uzak tutmamalı.",
+          "chds": [17],
+          "ornek": "Haklarını öğrenmek için bu uygulamayı kullanmak da bilgiye ulaşma hakkının bir parçası."
+        },
+        {
+          "id": "gelisme-4",
+          "baslik": "Çocuk işçiliği",
+          "metin": "Çocuklar sağlığına, eğitimine ve gelişimine zarar verecek işlerde çalıştırılamaz. Okula gitmene engel olan iş, hak ihlalidir.",
+          "chds": [32],
+          "ornek": "Aileye yardım etmek ile okula gidemeyecek kadar çalışmak aynı şey değildir."
+        }
+      ],
+      "quiz": [
+        {
+          "soru": "Oyun oynamak…",
+          "secenekler": ["Vakit kaybıdır", "Sadece ödevler bitince hak edilir", "Her çocuğun hakkıdır"],
+          "dogru": 2,
+          "aciklama": "Oyun ve dinlenme hakkı Sözleşme'de ayrı bir madde olarak yer alır."
+        },
+        {
+          "soru": "Bir çocuğun okula gitmek yerine çalıştırılması…",
+          "secenekler": ["Aile karar verirse normaldir", "Eğitim hakkının ihlalidir", "Sadece küçük çocuklar için sorundur"],
+          "dogru": 1,
+          "aciklama": "Eğitime engel olan çalışma, çocuk işçiliğidir."
+        }
+      ]
+    },
+    {
+      "id": "korunma",
+      "ad": "Korunma hakkı",
+      "renk": "teal",
+      "ozet": "Şiddetten, zorbalıktan, ihmalden ve kötü davranıştan korunmak senin hakkın.",
+      "onay": null,
+      "kartlar": [
+        {
+          "id": "korunma-1",
+          "baslik": "Şiddetten korunma",
+          "metin": "Hiç kimse, ailen bile, sana vuramaz, seni incitemez ya da korkutamaz. Her türlü şiddetten korunmak senin hakkın.",
+          "chds": [19],
+          "ornek": "\"Seni seviyorum, o yüzden vuruyorum\" doğru bir cümle değildir. Sevgi ile şiddet bir arada olmaz."
+        },
+        {
+          "id": "korunma-2",
+          "baslik": "Zorbalık ve siber zorbalık",
+          "metin": "Birinin sana sürekli kötü sözler söylemesi, seni dışlaması, alay etmesi ya da internette hakkında kötü şeyler paylaşması zorbalıktır. Bu senin suçun değildir.",
+          "chds": [19],
+          "ornek": "Sınıf grubunda senin fotoğrafınla dalga geçilmesi siber zorbalıktır. Ekran görüntüsü alıp bir yetişkine göstermek iyi bir ilk adımdır."
+        },
+        {
+          "id": "korunma-3",
+          "baslik": "Kötü dokunuş ve gizlilik istekleri",
+          "metin": "Kimse vücuduna sen istemeden dokunamaz. Biri sana \"bu aramızda sır\" diyorsa ya da seni rahatsız eden bir şey yapıyorsa, bunu güvendiğin bir yetişkine anlatmak doğru olandır. Sır tutmak zorunda değilsin.",
+          "chds": [34],
+          "ornek": "Rahatsız edici bir sır saklamanı isteyen kişi büyük biri ya da tanıdığın biri olsa bile, anlatmak doğrudur."
+        },
+        {
+          "id": "korunma-4",
+          "baslik": "İhmal",
+          "metin": "Bakımının, yemeğinin, sağlığının ya da güvenliğinin sürekli önemsenmemesi ihmaldir. Çocuğun bakılmaya hakkı vardır.",
+          "chds": [19, 27],
+          "ornek": "Uzun süre tek başına bırakılmak, hastalandığında ilgilenilmemesi ihmal olabilir."
+        },
+        {
+          "id": "korunma-5",
+          "baslik": "Mahremiyet hakkı",
+          "metin": "Özel alanın, eşyaların, mesajların ve fotoğrafların sana aittir. İzinsiz paylaşılamaz. Ailen seni korumak için bazı şeyleri kontrol edebilir ama bunu seninle konuşarak yapmalıdır.",
+          "chds": [16],
+          "ornek": "Fotoğrafının izinsiz paylaşılması, hesabına izinsiz girilmesi mahremiyet ihlalidir. Bu, çocuk YouTuber'lar için de geçerlidir."
+        },
+        {
+          "id": "korunma-6",
+          "baslik": "Ayrımcılık",
+          "metin": "Kız ya da erkek olman, dilin, dinin, engelin, ailenin durumu yüzünden sana farklı davranılamaz. Bütün haklar bütün çocuklar içindir.",
+          "chds": [2],
+          "ornek": "\"Kızlar bunu yapamaz\" ya da \"erkekler ağlamaz\" cümleleri eşitlik hakkına aykırıdır."
+        }
+      ],
+      "quiz": [
+        {
+          "soru": "Biri sana \"bu aramızda sır, kimseye söyleme\" diyor ve bu seni rahatsız ediyor. Ne yaparsın?",
+          "secenekler": ["Sır tutarım, söz verdim", "Güvendiğim bir yetişkine anlatırım", "Kimseye söylemem, utanırım"],
+          "dogru": 1,
+          "aciklama": "Seni rahatsız eden sırları saklamak zorunda değilsin. Anlatmak doğru olandır."
+        },
+        {
+          "soru": "Sınıf grubunda bir arkadaşının fotoğrafıyla dalga geçiliyor. Bu…",
+          "secenekler": ["Sadece şakadır", "Siber zorbalıktır", "Fotoğraf komikse normaldir"],
+          "dogru": 1,
+          "aciklama": "İnternette alay etmek ve aşağılamak siber zorbalıktır."
+        },
+        {
+          "soru": "Hangisi doğrudur?",
+          "secenekler": ["Ailen sana vurabilir çünkü onlar yetişkin", "Hiç kimse sana vuramaz", "Öğretmen vurabilir, aile vuramaz"],
+          "dogru": 1,
+          "aciklama": "Her türlü şiddetten korunma hakkı herkese karşı geçerlidir."
+        }
+      ]
+    },
+    {
+      "id": "katilim",
+      "ad": "Katılım hakkı",
+      "renk": "plum",
+      "ozet": "Görüşünü söylemek ve dinlenilmek senin hakkın.",
+      "onay": null,
+      "kartlar": [
+        {
+          "id": "katilim-1",
+          "baslik": "Görüşünü söyleme hakkı",
+          "metin": "Seni ilgilendiren konularda görüşünü söyleme hakkın var ve yetişkinler bunu dikkate almalı. Yaşın küçük diye düşüncen önemsiz değildir.",
+          "chds": [12],
+          "ornek": "Ailen taşınmayı düşünüyorsa senin ne hissettiğini sorması, görüşünü ciddiye alması gerekir."
+        },
+        {
+          "id": "katilim-2",
+          "baslik": "İfade özgürlüğü",
+          "metin": "Düşüncelerini söyleyebilir, yazabilir, çizebilirsin. Tek sınır: başkalarına zarar vermemek ve başkalarının haklarına saygı göstermek.",
+          "chds": [13],
+          "ornek": "Okul gazetesine yazı yazmak, bir konuda fikrini söylemek ifade özgürlüğüdür."
+        },
+        {
+          "id": "katilim-3",
+          "baslik": "Haklarını bilme hakkı",
+          "metin": "Devletler çocuklara haklarını öğretmekle yükümlüdür. Haklarını bilmek, onları korumanın ilk adımıdır.",
+          "chds": [42],
+          "ornek": "Bu uygulamanın var olma sebebi de bu maddedir."
+        },
+        {
+          "id": "katilim-4",
+          "baslik": "Arkadaş edinme ve bir araya gelme",
+          "metin": "Arkadaşlarınla bir araya gelme, kulüp kurma, birlikte bir şeyler yapma hakkın var.",
+          "chds": [15],
+          "ornek": "Okulda bir çevre kulübü kurmak istemek katılım hakkının parçasıdır."
+        }
+      ],
+      "quiz": [
+        {
+          "soru": "Seni ilgilendiren bir karar alınırken görüşünün sorulması…",
+          "secenekler": ["Yetişkinlerin nezaketidir", "Senin hakkındır", "Sadece 15 yaş üstü için geçerlidir"],
+          "dogru": 1,
+          "aciklama": "Görüşünü söyleme ve dinlenilme hakkı her çocuk için geçerlidir."
+        }
+      ]
+    }
+  ]
+}
