@@ -15,7 +15,7 @@ services:
       - key: VOKI_MODEL
         value: claude-haiku-5-5
       - key: NODE_VERSION
-        value: "20"
+        value: "22"
       - key: VOKI_DAILY_LIMIT
         value: "60"
       - key: CORS_ORIGIN
